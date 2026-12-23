@@ -65,17 +65,21 @@
 </div>
 <h1>Publications</h1>
 <p>
-<a href="#y2026">2026</a> |
+<a href="#y2027">2027</a> |
+      <a href="#y2026">2026</a> |
       <a href="#y2025">2025</a> |
       <a href="#y2024">2024</a> |
       <a href="#y2023">2023</a> |
-      <a href="#y2022">2022</a> |
-      <a href="#y2021">2021 and earlier</a>
+      <a href="#y2022">2022 and earlier</a>
 </p>
+<div class="pub-year" id="y2027">2027</div>
+<ul class="publist">
+<li class="pub-entry conference">A. B. Ardic and E. Koyuncu, “RUMOR Has It: Correcting Participation Bias in Decentralized Language Model Fine-Tuning,” International Conference on Learning Representations, San Francisco, CA, Apr. 26–30, 2027.</li>
+</ul>
 <div class="pub-year" id="y2026">2026</div>
 <ul class="publist">
 <li class="pub-entry conference"> A. B. Ardic and E. Koyuncu, ``Who Gets Heard by Gossip? Correcting Participation Bias in Decentralized Language-Model Fine-Tuning,'' Neural Information Processing Systems (NeurIPS): Workshop on Collaborative, Open, and DECentralized training of Foundation Models (CODEC-FM), Dec. 2026.
-<li class="pub-entry conference"> E. Koyuncu,  ``WaterPrune: Waterfilling Sparse Foundation Models in Resource-Constrained AI,'' Neural Information Processing Systems (NeurIPS): Global South AI Workshop, Dec. 2026.
+<li class="pub-entry conference"> E. Koyuncu,  ``WaterPrune: Waterfilling Sparse Foundation Models in Resource-Constrained AI,'' Neural Information Processing Systems (NeurIPS): Global South AI Workshop, Dec. 2026. <b>Spotlight oral presentation (10% of accepted papers).</b>
 <li class="pub-entry conference"> A. B. Ardic and E. Koyuncu, ``When Does Spatial Cooperation Help? Contamination Regimes in Decentralized Online Spectrum Anomaly,'' IEEE Military Communications Conference (MILCOM): Workshop S4: Smart Systems for Signal Intelligence, Sensing, and Electromagnetic Spectrum Operations, National Capital Region, USA, Oct. 12, 2026. </li>
 <li class="pub-entry conference"> M. Mishal and E. Koyuncu, ``Hybrid Predictive Guidance with Residual Reinforcement Learning for Autonomous UAS Interception,'' IEEE Military Communications Conference (MILCOM) : 1st Workshop on Assurance and Resilience for UAS and Counter-UAS Systems (AeroShield), National Capital Region, USA, Oct. 12, 2026. </li>
 <li class="pub-entry journal"> E. Hamdan, A. F. Tharima, M. Z. M. Tohir, D. N. S. Musa, E. Koyuncu, A. C. Watts, and A. E. Cetin, ``Toward Generalizable Deep Learning Based Peatland Fire Detection via Walsh--Hadamard Transform and Domain Adaptation,'' Springer Nature: Signal, Image and Video Processing, accepted Aug. 2026.</li>
@@ -118,18 +122,15 @@
 <li class="pub-entry journal">P. Li, E. Koyuncu, H. Seferoglu, “Adaptive and resilient model-distributed inference in edge computing systems,” IEEE Open Journal of the Communications Society, vol. 4, May 2023.</li>
 <li class="pub-entry conference">E. Koyuncu, “Memorization capacity of neural networks with conditional computation,” International Conference on Learning Representations, May 2023.</li>
 </ul>
-<div class="pub-year" id="y2022">2022</div>
+<div class="pub-year" id="y2022">2022 and earlier</div>
 <ul class="publist">
 <li class="pub-entry conference">T. Li, H. Seferoglu, E. Koyuncu, “REDIT: Resilient distributed text-to-speech at edge networks,” IEEE Global Communications Conference, Dec. 2022.</li>
-<li class="pub-entry conference">A. Gormez, E. Koyuncu, “Pruning early exit networks,” Workshop on Sparsity in Neural Networks, July 2022.</li>
 <li class="pub-entry journal">M. Shabanighazikelayeh, E. Koyuncu, “Optimal placement of UAVs for minimum outage probability,” IEEE Transactions on Vehicular Technology, Sept. 2022.</li>
+<li class="pub-entry conference">A. Gormez, E. Koyuncu, “Pruning early exit networks,” Workshop on Sparsity in Neural Networks, July 2022.</li>
 <li class="pub-entry conference">A. Gormez, V. Dasari, E. Koyuncu, “E2CM: Early exit via class means for efficient supervised and unsupervised learning,” IEEE World Congress on Computational Intelligence (WCCI): International Joint Conference on Neural Networks (IJCNN), July 2022. Also presented at Eastern European Machine Learning Summer School, July 2022 (<b>Top-voted poster of the summer school</b>).</li>
 <li class="pub-entry conference">H. Pan, D. Badawi, C. Chen, A. Watts, E. Koyuncu, A. E. Cetin, “Deep neural network with Walsh-Hadamard transform layer for ember detection during a wildfire,” 18th CVPR Workshop on Perception Beyond the Visible Spectrum (PBVS), June 2022.</li>
 <li class="pub-entry conference">H. Pan, D. Badawi, R. Miao, E. Koyuncu, A. E. Cetin, “Multiplication-avoiding variant of power iteration with applications,” IEEE ICASSP, May 2022.</li>
-</ul>
-<div class="pub-year" id="y2021">2021 and earlier</div>
-<ul class="publist">
-<li class="pub-entry conference">H. Pan, D. Badawi, E. Koyuncu, A. E. Cetin, “Robust principal component analysis using a novel kernel related with the L1-norm,” EUSIPCO, Aug. 2021.</li>
+<li class="pub-entry conference" id="y2021">H. Pan, D. Badawi, E. Koyuncu, A. E. Cetin, “Robust principal component analysis using a novel kernel related with the L1-norm,” EUSIPCO, Aug. 2021.</li>
 <li class="pub-entry conference">P. Li, H. Seferoglu, V. Dasari, E. Koyuncu, “Model-distributed DNN training for memory-constrained edge computing devices,” IEEE LANMAN, July 2021.</li>
 <li class="pub-entry conference">P. Li, E. Koyuncu, H. Seferoglu, “RESPIPE: Resilient model-distributed DNN training at edge networks,” IEEE ICASSP, June 2021.</li>
 <li class="pub-entry conference">M. Shabanighazikelayeh and E. Koyuncu, “Optimal UAV deployment for rate maximization in IoT networks,” IEEE PIMRC, Sept. 2020.</li>
@@ -229,6 +230,7 @@
 
   const root = document.documentElement;
   const display = document.getElementById('pub-font-size-display');
+  if (!display) return;
   const MIN = 12;
   const MAX = 24;
   const DEFAULT = 16;
